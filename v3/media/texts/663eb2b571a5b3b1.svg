@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3840" height="2160" viewBox="0 0 3840 2160">
+<defs>
+<g>
+<g id="glyph-0-0">
+<path d="M 0.445312 0 L 0.859375 0 L 0.859375 -1.539062 L 2.378906 -1.539062 L 2.378906 0 L 2.785156 0 L 2.785156 -3.257812 L 2.378906 -3.257812 L 2.378906 -1.894531 L 0.859375 -1.894531 L 0.859375 -3.257812 L 0.445312 -3.257812 Z "/>
+</g>
+</g>
+</defs>
+<g fill="rgb(83.921569%, 61.960784%, 18.039216%)" fill-opacity="1">
+<use xlink:href="#glyph-0-0" x="30" y="25.154297"/>
+</g>
+</svg>

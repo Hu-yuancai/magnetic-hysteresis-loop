@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1a_instrument_overview/2160p60/partial_movie_files/S1aInstrumentOverview/2604217303_1024279422_3988947655.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1a_instrument_overview/2160p60/partial_movie_files/S1aInstrumentOverview/3450481635_3317210433_3169985007.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1a_instrument_overview/2160p60/partial_movie_files/S1aInstrumentOverview/3450481635_1636115643_2822185663.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1a_instrument_overview/2160p60/partial_movie_files/S1aInstrumentOverview/3450481635_3317210433_86551725.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1a_instrument_overview/2160p60/partial_movie_files/S1aInstrumentOverview/3450481635_4157236240_3546323317.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1a_instrument_overview/2160p60/partial_movie_files/S1aInstrumentOverview/3450481635_4201744490_1726575599.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1a_instrument_overview/2160p60/partial_movie_files/S1aInstrumentOverview/3450481635_4068854010_1726575599.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1a_instrument_overview/2160p60/partial_movie_files/S1aInstrumentOverview/3450481635_3075096643_3893468666.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1a_instrument_overview/2160p60/partial_movie_files/S1aInstrumentOverview/3450481635_1419622631_1730849135.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1a_instrument_overview/2160p60/partial_movie_files/S1aInstrumentOverview/3450481635_1240993186_2358810818.mp4'

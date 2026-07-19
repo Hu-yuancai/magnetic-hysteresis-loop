@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1c_coil_flux/2160p60/partial_movie_files/S1cCoilFlux/2604217303_1909023577_3988947655.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1c_coil_flux/2160p60/partial_movie_files/S1cCoilFlux/3450481635_1365374063_1621475461.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1c_coil_flux/2160p60/partial_movie_files/S1cCoilFlux/3450481635_27229347_1500210157.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1c_coil_flux/2160p60/partial_movie_files/S1cCoilFlux/3450481635_835134368_2869153749.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1c_coil_flux/2160p60/partial_movie_files/S1cCoilFlux/3450481635_2904872760_1393196413.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1c_coil_flux/2160p60/partial_movie_files/S1cCoilFlux/3450481635_352716788_793018259.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1c_coil_flux/2160p60/partial_movie_files/S1cCoilFlux/3450481635_3432871943_3430440956.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1c_coil_flux/2160p60/partial_movie_files/S1cCoilFlux/3450481635_1585666814_773113697.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1c_coil_flux/2160p60/partial_movie_files/S1cCoilFlux/3450481635_2289642801_2358810818.mp4'

@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s2d_soft_hard/2160p60/partial_movie_files/S2dSoftHard/2604217303_108785102_3988947655.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s2d_soft_hard/2160p60/partial_movie_files/S2dSoftHard/3450481635_1620068105_976038896.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s2d_soft_hard/2160p60/partial_movie_files/S2dSoftHard/3450481635_3656445158_3621812406.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s2d_soft_hard/2160p60/partial_movie_files/S2dSoftHard/3450481635_1585666814_3681394282.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s2d_soft_hard/2160p60/partial_movie_files/S2dSoftHard/3450481635_2174908790_2358810818.mp4'

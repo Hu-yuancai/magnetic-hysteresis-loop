@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4e_material_switch/2160p60/partial_movie_files/S4eMaterialSwitch/2604217303_3898372935_3988947655.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4e_material_switch/2160p60/partial_movie_files/S4eMaterialSwitch/3450481635_3907822944_4108253040.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4e_material_switch/2160p60/partial_movie_files/S4eMaterialSwitch/3450481635_4026399404_2786376984.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4e_material_switch/2160p60/partial_movie_files/S4eMaterialSwitch/3450481635_1959358871_1003139280.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4e_material_switch/2160p60/partial_movie_files/S4eMaterialSwitch/3450481635_3558326441_2718367178.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4e_material_switch/2160p60/partial_movie_files/S4eMaterialSwitch/3450481635_2278148758_74336024.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4e_material_switch/2160p60/partial_movie_files/S4eMaterialSwitch/3450481635_1585666814_2068309350.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4e_material_switch/2160p60/partial_movie_files/S4eMaterialSwitch/3450481635_4194375128_2358810818.mp4'

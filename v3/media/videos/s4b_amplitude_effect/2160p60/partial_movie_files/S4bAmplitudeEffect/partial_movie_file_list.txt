@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4b_amplitude_effect/2160p60/partial_movie_files/S4bAmplitudeEffect/2604217303_3077050129_3988947655.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4b_amplitude_effect/2160p60/partial_movie_files/S4bAmplitudeEffect/3450481635_3884441827_4217136288.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4b_amplitude_effect/2160p60/partial_movie_files/S4bAmplitudeEffect/3450481635_3296230623_1711711256.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4b_amplitude_effect/2160p60/partial_movie_files/S4bAmplitudeEffect/3450481635_3185720773_214903004.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4b_amplitude_effect/2160p60/partial_movie_files/S4bAmplitudeEffect/3450481635_1667504932_1686226781.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4b_amplitude_effect/2160p60/partial_movie_files/S4bAmplitudeEffect/3450481635_3075096643_4083613829.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s4b_amplitude_effect/2160p60/partial_movie_files/S4bAmplitudeEffect/3450481635_3817309863_2358810818.mp4'

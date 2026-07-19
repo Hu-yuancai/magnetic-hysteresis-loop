@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3a_circuit_overview/2160p60/partial_movie_files/S3aCircuitOverview/2604217303_3076355470_1238302763.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3a_circuit_overview/2160p60/partial_movie_files/S3aCircuitOverview/3450481635_1235801244_4134686112.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3a_circuit_overview/2160p60/partial_movie_files/S3aCircuitOverview/3450481635_1565810059_1712321011.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3a_circuit_overview/2160p60/partial_movie_files/S3aCircuitOverview/3450481635_2558369427_3282931698.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3a_circuit_overview/2160p60/partial_movie_files/S3aCircuitOverview/3450481635_686925808_1320259048.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3a_circuit_overview/2160p60/partial_movie_files/S3aCircuitOverview/3450481635_1585666814_3796946562.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3a_circuit_overview/2160p60/partial_movie_files/S3aCircuitOverview/3450481635_1742974798_2358810818.mp4'

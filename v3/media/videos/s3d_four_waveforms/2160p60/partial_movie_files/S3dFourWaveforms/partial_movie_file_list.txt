@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3d_four_waveforms/2160p60/partial_movie_files/S3dFourWaveforms/2604217303_3117502797_1238302763.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3d_four_waveforms/2160p60/partial_movie_files/S3dFourWaveforms/3450481635_3075096643_4283521725.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3d_four_waveforms/2160p60/partial_movie_files/S3dFourWaveforms/3450481635_1854501957_1214053760.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3d_four_waveforms/2160p60/partial_movie_files/S3dFourWaveforms/3450481635_1224069484_2663375254.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3d_four_waveforms/2160p60/partial_movie_files/S3dFourWaveforms/3450481635_1257766405_2624901506.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3d_four_waveforms/2160p60/partial_movie_files/S3dFourWaveforms/3450481635_3245003569_2971537365.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3d_four_waveforms/2160p60/partial_movie_files/S3dFourWaveforms/3450481635_3390482947_2974058333.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3d_four_waveforms/2160p60/partial_movie_files/S3dFourWaveforms/3450481635_2354374403_3966181670.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s3d_four_waveforms/2160p60/partial_movie_files/S3dFourWaveforms/3450481635_868446115_2358810818.mp4'

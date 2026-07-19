@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1b_panel_annotation/2160p60/partial_movie_files/S1bPanelAnnotation/2604217303_2857049730_1238302763.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1b_panel_annotation/2160p60/partial_movie_files/S1bPanelAnnotation/3450481635_2900063447_3171113245.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1b_panel_annotation/2160p60/partial_movie_files/S1bPanelAnnotation/3450481635_3664755836_1012120726.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1b_panel_annotation/2160p60/partial_movie_files/S1bPanelAnnotation/3450481635_3402859896_4234684466.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1b_panel_annotation/2160p60/partial_movie_files/S1bPanelAnnotation/3450481635_3656450043_2389985228.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1b_panel_annotation/2160p60/partial_movie_files/S1bPanelAnnotation/3450481635_2138802820_3139119209.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1b_panel_annotation/2160p60/partial_movie_files/S1bPanelAnnotation/3450481635_2668777865_4204085867.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1b_panel_annotation/2160p60/partial_movie_files/S1bPanelAnnotation/3450481635_1339545303_117086945.mp4'
+file 'file:D:/all_subjects/2026物理实验竞赛/2026-07-10启动/v3/media/videos/s1b_panel_annotation/2160p60/partial_movie_files/S1bPanelAnnotation/3450481635_3055026681_2358810818.mp4'
